@@ -1,0 +1,17 @@
+# Ignore object files and executables
+*.o
+*.out
+*.exe
+
+# Lab binaries
+btest
+dlc
+fshow
+ishow
+
+# Debugger files
+*.gdb
+
+# Common backup/temp files
+*~
+*.swp
